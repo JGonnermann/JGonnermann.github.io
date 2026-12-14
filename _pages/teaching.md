@@ -11,10 +11,11 @@ nav_order: 3
 
 #### current thesis opportunities
 
-- AI multi-agent systems for schools
-- AI for adaptive augmented reality
+- design and develop an applications for teachers that we can use in schools
+- develop and test an AI multi-agent systems for schools
+- design, develop and test an AI for adaptive augmented reality
 
-Interested in writing your thesis on one of these topics? [Send me an email](mailto:gonnermann-mueller@zib.de) with a short note on your background and interests.
+Are you interested in writing your thesis on one of these topics or working on an internship project? [Send me an email](mailto:gonnermann-mueller@zib.de) with a short note on your background and interests.
 
 </div>
 
