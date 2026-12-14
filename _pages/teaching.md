@@ -11,9 +11,9 @@ nav_order: 3
 
 #### current thesis opportunities
 
-- design and develop an applications for teachers that we can use in schools
-- develop and test an AI multi-agent systems for schools
-- design, develop and test an AI for adaptive augmented reality
+- Design and develop an app for teachers based on their specific needs, which we can then implement directly in schools
+- Join us in working on our existing AI multi-agent system, Facet, and help us continue to develop and test it 
+- Design, develop and test an adaptive augmented reality application
 
 Are you interested in writing your thesis on one of these topics or working on an internship project? [Send me an email](mailto:gonnermann-mueller@zib.de) with a short note on your background and interests.
 
